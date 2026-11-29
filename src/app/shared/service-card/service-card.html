@@ -1,0 +1,10 @@
+<article class="card">
+  <div class="icon">{{ service().icon }}</div>
+  <h4>{{ service().title }}</h4>
+  <p>{{ service().text }}</p>
+  <ul>
+    @for (p of service().points; track p) {
+      <li>{{ p }}</li>
+    }
+  </ul>
+</article>

@@ -1,0 +1,19 @@
+<header class="header" [class.scrolled]="scrolled()">
+  <div class="container header-inner">
+    <a class="brand" appScrollTo="top" (click)="closeMenu()" aria-label="HForge – accueil">
+      <img src="logo-h.png" alt="" class="brand-h" />
+      <img src="logo-forge.png" alt="HForge" class="brand-forge" />
+    </a>
+
+    <nav class="nav" [class.open]="menuOpen()">
+      @for (item of nav; track item.id) {
+        <a [appScrollTo]="item.id" (click)="closeMenu()">{{ item.label }}</a>
+      }
+      <a class="btn btn-primary btn-sm" appScrollTo="contact" (click)="closeMenu()">Démarrer un projet</a>
+    </nav>
+
+    <button class="burger" (click)="menuOpen.set(!menuOpen())" [attr.aria-expanded]="menuOpen()" aria-label="Menu">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</header>

@@ -40,3 +40,126 @@ img {
 a {
   color: inherit;
 }
+
+.container {
+  width: min(1160px, 92%);
+  margin-inline: auto;
+}
+
+/* Buttons */
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0.85rem 1.5rem;
+  border-radius: 999px;
+  font-weight: 600;
+  font-size: 0.95rem;
+  text-decoration: none;
+  border: 2px solid transparent;
+  cursor: pointer;
+  transition:
+    transform 0.2s,
+    box-shadow 0.2s,
+    background 0.2s;
+  &:hover {
+    transform: translateY(-2px);
+  }
+  &:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+    transform: none;
+  }
+}
+.btn-sm {
+  padding: 0.55rem 1.1rem;
+  font-size: 0.88rem;
+}
+.btn-primary {
+  background: linear-gradient(135deg, var(--blue), var(--blue-2));
+  color: #fff;
+  box-shadow: 0 8px 24px rgba(26, 63, 224, 0.3);
+}
+.btn-ghost {
+  border-color: var(--line);
+  color: var(--ink);
+  background: #fff;
+  &:hover {
+    border-color: var(--blue);
+  }
+}
+.btn-light {
+  background: #fff;
+  color: var(--blue);
+}
+
+.lead {
+  margin: 1.3rem 0 2rem;
+  font-size: 1.1rem;
+  color: var(--muted);
+  max-width: 56ch;
+  strong {
+    color: var(--ink);
+  }
+}
+
+/* Sections */
+.section {
+  padding: 6rem 0;
+}
+.section-head {
+  text-align: center;
+  max-width: 700px;
+  margin: 0 auto 3rem;
+  p {
+    color: var(--muted);
+    margin-top: 0.8rem;
+  }
+}
+.eyebrow {
+  display: inline-block;
+  text-transform: uppercase;
+  letter-spacing: 0.12em;
+  font-size: 0.78rem;
+  font-weight: 700;
+  color: var(--blue);
+  margin-bottom: 0.7rem;
+  &.light {
+    color: #a9c0ff;
+  }
+}
+h2 {
+  font-size: clamp(1.8rem, 3.5vw, 2.6rem);
+  font-weight: 700;
+  color: var(--navy);
+}
+
+/* Reveal animation */
+.reveal {
+  opacity: 0;
+  transform: translateY(24px);
+  transition:
+    opacity 0.7s ease,
+    transform 0.7s ease;
+  &.visible {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+@media (max-width: 760px) {
+  .section {
+    padding: 4rem 0;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .reveal {
+    transition: none;
+    opacity: 1;
+    transform: none;
+  }
+  html {
+    scroll-behavior: auto;
+  }
+}

@@ -1,0 +1,23 @@
+<section id="services" class="section">
+  <div class="container">
+    <div class="section-head" appReveal>
+      <span class="eyebrow">Nos services</span>
+      <h2>Du code à l’infrastructure, nous couvrons tout</h2>
+      <p>Une équipe polyvalente pour développer vos produits et sécuriser vos systèmes.</p>
+    </div>
+
+    <h3 class="group-title" appReveal>Développement</h3>
+    <div class="grid g3">
+      @for (s of devServices; track s.title) {
+        <app-service-card appReveal [service]="s" />
+      }
+    </div>
+
+    <h3 class="group-title" appReveal>Conseil, réseau & formation</h3>
+    <div class="grid g4">
+      @for (s of networkServices; track s.title) {
+        <app-service-card appReveal [service]="s" />
+      }
+    </div>
+  </div>
+</section>

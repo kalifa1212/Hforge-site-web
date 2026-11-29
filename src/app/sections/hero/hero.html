@@ -1,0 +1,41 @@
+<section class="hero">
+  <div class="hero-bg" aria-hidden="true"></div>
+  <div class="container hero-inner">
+    <div class="hero-text">
+      <span class="chip">🇨🇲 Startup tech · {{ site.location }}</span>
+      <h1>{{ site.slogan }}.</h1>
+      <p class="lead">
+        HForge conçoit des <strong>APIs Spring Boot</strong>, des <strong>applications mobiles</strong> et des
+        <strong>solutions numériques</strong> sur mesure, et accompagne les entreprises par le conseil, la
+        maintenance réseau et la formation.
+      </p>
+      <div class="hero-cta">
+        <a class="btn btn-primary" appScrollTo="services">Découvrir nos services</a>
+        <a class="btn btn-ghost" appScrollTo="hackathon">Nos hackathons</a>
+      </div>
+      <ul class="stack">
+        @for (s of stack; track s) {
+          <li>{{ s }}</li>
+        }
+      </ul>
+    </div>
+
+    <div class="hero-visual" aria-hidden="true">
+      <div class="code-card">
+        <div class="dots"><i></i><i></i><i></i></div>
+        <pre><code><span class="c">// HForge · API Spring Boot</span>
+<span class="k">&#64;RestController</span>
+<span class="k">class</span> <span class="t">FutureController</span> &#123;
+
+  <span class="k">&#64;GetMapping</span>(<span class="s">"/future"</span>)
+  <span class="t">String</span> <span class="f">forge</span>() &#123;
+    <span class="k">return</span> <span class="s">"Forgeons l'avenir ensemble"</span>;
+  &#125;
+&#125;</code></pre>
+      </div>
+      <div class="float-badge b1">Java · Spring Boot</div>
+      <div class="float-badge b2">Mobile</div>
+      <div class="float-badge b3">Formation</div>
+    </div>
+  </div>
+</section>

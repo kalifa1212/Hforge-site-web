@@ -1,0 +1,74 @@
+:host {
+  display: block;
+}
+
+/* Hackathon */
+.hackathon {
+  background: linear-gradient(135deg, var(--navy), var(--navy-2) 60%, #1a2f8a);
+  color: #fff;
+  h2 {
+    color: #fff;
+  }
+  .lead {
+    color: #c4cdf0;
+    strong {
+      color: #fff;
+    }
+  }
+}
+.hack-inner {
+  display: grid;
+  grid-template-columns: 1.2fr 1fr;
+  gap: 3.5rem;
+  align-items: center;
+}
+.checks {
+  list-style: none;
+  padding: 0;
+  margin-bottom: 2rem;
+  li {
+    padding-left: 1.7rem;
+    position: relative;
+    margin-top: 0.6rem;
+    color: #dbe2ff;
+    &::before {
+      content: '➜';
+      position: absolute;
+      left: 0;
+      color: #7aa2ff;
+    }
+  }
+}
+.hack-cards {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1rem;
+  .mini {
+    padding: 1.5rem;
+    border-radius: var(--radius);
+    background: rgba(255, 255, 255, 0.07);
+    border: 1px solid rgba(255, 255, 255, 0.14);
+    strong {
+      display: block;
+      font-family: 'Sora', sans-serif;
+      font-size: 1.4rem;
+      color: #fff;
+    }
+    span {
+      font-size: 0.88rem;
+      color: #b6c1ee;
+    }
+  }
+}
+
+@media (max-width: 980px) {
+  .hack-inner {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 760px) {
+  .hack-cards {
+    grid-template-columns: 1fr;
+  }
+}

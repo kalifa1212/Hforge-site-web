@@ -1,0 +1,36 @@
+<section id="about" class="section">
+  <div class="container about">
+    <div class="about-card" appReveal>
+      <div class="avatar">HO</div>
+      <h3>{{ site.founder.name }}</h3>
+      <p class="role">Fondateur de HForge</p>
+      <div class="tags">
+        @for (r of site.founder.roles; track r) {
+          <span>{{ r }}</span>
+        }
+      </div>
+    </div>
+
+    <div appReveal>
+      <span class="eyebrow">À propos</span>
+      <h2>Une startup née de la passion de bâtir</h2>
+      <p>
+        HForge a été fondée par <strong>{{ site.founder.name }}</strong>, architecte système et formateur. Notre
+        conviction : la technologie est un levier de développement, à condition d’être bien conçue, bien
+        transmise et bien maintenue.
+      </p>
+      <p>
+        Nous associons expertise d’architecture, rigueur d’ingénierie et pédagogie pour livrer des solutions
+        durables et faire grandir l’écosystème numérique camerounais.
+      </p>
+      <div class="values">
+        @for (v of values; track v.title) {
+          <div>
+            <h5>{{ v.title }}</h5>
+            <p>{{ v.text }}</p>
+          </div>
+        }
+      </div>
+    </div>
+  </div>
+</section>

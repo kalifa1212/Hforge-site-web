@@ -1,0 +1,35 @@
+<section id="contact" class="section contact">
+  <div class="container contact-inner">
+    <div appReveal>
+      <span class="eyebrow">Contact</span>
+      <h2>Parlons de votre projet</h2>
+      <p>Une idée, un besoin, une formation à organiser ? Écrivez-nous, nous vous répondons rapidement.</p>
+      <ul class="infos">
+        <li>📍 {{ site.location }}</li>
+        <li>✉️ <a [href]="'mailto:' + site.contact.email">{{ site.contact.email }}</a></li>
+        <li>📞 {{ site.contact.phone }}</li>
+      </ul>
+      <div class="socials">
+        <a [href]="site.contact.whatsapp" target="_blank" rel="noopener">WhatsApp</a>
+        <a [href]="site.contact.linkedin" target="_blank" rel="noopener">LinkedIn</a>
+        <a [href]="site.contact.github" target="_blank" rel="noopener">GitHub</a>
+      </div>
+    </div>
+
+    <form class="form" appReveal (ngSubmit)="send()" #f="ngForm">
+      <label>Nom
+        <input name="name" [(ngModel)]="form.name" required placeholder="Votre nom" />
+      </label>
+      <label>Email
+        <input name="email" type="email" [(ngModel)]="form.email" required placeholder="vous@exemple.com" />
+      </label>
+      <label>Sujet
+        <input name="subject" [(ngModel)]="form.subject" placeholder="Ex : développement d’API" />
+      </label>
+      <label>Message
+        <textarea name="message" rows="5" [(ngModel)]="form.message" required placeholder="Décrivez votre besoin…"></textarea>
+      </label>
+      <button class="btn btn-primary" type="submit" [disabled]="f.invalid">Envoyer le message</button>
+    </form>
+  </div>
+</section>

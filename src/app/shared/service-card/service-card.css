@@ -1,0 +1,57 @@
+:host {
+  display: block;
+}
+
+.card {
+  height: 100%;
+  padding: 1.8rem;
+  border-radius: var(--radius);
+  border: 1px solid var(--line);
+  background: #fff;
+  transition:
+    transform 0.25s,
+    box-shadow 0.25s,
+    border-color 0.25s;
+  &:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 20px 40px rgba(26, 63, 224, 0.12);
+    border-color: var(--blue-2);
+  }
+  .icon {
+    width: 52px;
+    height: 52px;
+    display: grid;
+    place-items: center;
+    font-size: 1.5rem;
+    border-radius: 14px;
+    background: var(--bg);
+    margin-bottom: 1.1rem;
+  }
+  h4 {
+    font-size: 1.1rem;
+    margin-bottom: 0.6rem;
+    color: var(--navy);
+  }
+  p {
+    color: var(--muted);
+    font-size: 0.93rem;
+  }
+  ul {
+    list-style: none;
+    padding: 0;
+    margin-top: 1rem;
+    font-size: 0.85rem;
+    li {
+      padding-left: 1.3rem;
+      position: relative;
+      margin-top: 0.3rem;
+      &::before {
+        content: '✓';
+        position: absolute;
+        left: 0;
+        color: var(--blue);
+        font-weight: 700;
+      }
+    }
+  }
+}
